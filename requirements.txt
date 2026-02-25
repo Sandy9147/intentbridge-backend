@@ -1,0 +1,21 @@
+# Context Collapse Detection System — Backend
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# NLP
+sentence-transformers==3.1.1
+numpy>=1.26,<3.0
+
+# Settings management
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+httpx==0.27.2
+
+# Type stubs (optional, for IDE support)
+mypy==1.11.2
